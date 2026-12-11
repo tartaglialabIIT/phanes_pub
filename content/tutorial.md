@@ -353,9 +353,7 @@ For every analysis:
 
 ## **5\. Custom Feature Calculation (PDB Input)**
 
-We provide feature calculation for Physical/Chemical, Structural and Graph features. 
-
-For Thermostability Features users can use [https://tools.tartaglialab.com/new\_submission/thermometer](https://tools.tartaglialab.com/new_submission/thermometer) and use the results in Ts\_global\_score.csv
+We provide feature calculation for Physical/Chemical, Structural, Graph and Thermostability features. 
 
 ### **Steps**
 
